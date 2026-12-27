@@ -214,5 +214,41 @@
     "locale": "en-IN",
     "geo": [12.9716, 77.5946],
     "device": {"name": "Galaxy S24, Chrome (Chromium)", "emulate": "Galaxy S24", "theme": "light", "increase_contrast": true}
+  },
+  {
+    "id": "marta",
+    "platform": "web",
+    "profile": "Retired, 67, from Montevideo, reads Spanish, low patience, gives up when a page looks crowded.",
+    "goal": "Find an outing for this weekend that you like and save it so you can find it again.",
+    "locale": "es-UY",
+    "geo": [-34.9011, -56.1645],
+    "device": {"name": "iPhone SE, Safari (WebKit)", "emulate": "iPhone SE", "theme": "light"}
+  },
+  {
+    "id": "nico",
+    "platform": "web",
+    "profile": "Student, 22, from Montevideo, reads Spanish, in a hurry, skips every text, dark mode everywhere.",
+    "goal": "Find something to do tonight in Montevideo, with its time and place, in as few taps as possible.",
+    "locale": "es-UY",
+    "geo": [-34.9058, -56.1913],
+    "device": {"name": "Pixel 7, Chrome (Chromium)", "emulate": "Pixel 7", "theme": "dark"}
+  },
+  {
+    "id": "laura",
+    "platform": "web",
+    "profile": "Accountant, 38, from Montevideo, reads Spanish, never shares her location: picks the area by hand and never taps a GPS button.",
+    "goal": "Find a place to eat near Pocitos and get its address.",
+    "locale": "es-UY",
+    "geo": [-34.9106, -56.1500],
+    "device": {"name": "iPhone 15 Pro Max, Safari (WebKit)", "emulate": "iPhone 15 Pro Max", "theme": "light"}
+  },
+  {
+    "id": "diego",
+    "platform": "web",
+    "profile": "Salesman, 45, on holiday with his family, reads Spanish, first time on this site, reads carefully before tapping.",
+    "goal": "Build an itinerary for one day in Punta del Este with at least two plans.",
+    "locale": "es-UY",
+    "geo": [-34.9620, -54.9510],
+    "device": {"name": "Galaxy S24, Chrome (Chromium)", "emulate": "Galaxy S24", "theme": "light"}
   }
 ]
